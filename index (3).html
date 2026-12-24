@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dima Naeem Mirza | Data Analyst</title>
+<style>
+:root{--blue:#1e3a8a;--dark:#052f3b;--bg:#f8fafc;--text:#1f2937}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.6 system-ui,sans-serif;background:var(--bg);color:var(--text)}
+header{background:linear-gradient(135deg,var(--blue),var(--dark));color:#fff;text-align:center;padding:48px 16px}
+header img{width:140px;height:140px;border-radius:50%;object-fit:cover}
+.btn{display:inline-block;background:#fff;color:var(--blue);padding:8px 16px;border-radius:6px;margin:6px;text-decoration:none;font-weight:600}
+section{max-width:960px;margin:auto;padding:32px 16px}
+h2{color:var(--blue);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.card{background:#fff;border-radius:10px;padding:16px;box-shadow:0 4px 8px #0001}
+.card img{width:100%;height:170px;object-fit:cover;object-position:top;border-radius:6px}
+a{color:var(--blue)}
+#chat{position:fixed;right:16px;bottom:16px;text-align:right}
+#chat button{background:var(--blue);color:#fff;border:0;border-radius:20px;padding:10px 16px;cursor:pointer}
+#box{width:260px;text-align:left;margin-bottom:8px}
+#box button{margin:4px 4px 0 0;font-size:14px}
+footer{text-align:center;padding:32px 16px 90px}
+</style></head><body>
+<header>
+<img src="dima-123.jpg" alt="Dima Naeem Mirza">
+<h1>Dima Naeem Mirza</h1>
+<p>Data Analyst | SQL, Power BI, Tableau, Excel<br>Computer Science graduate with IT and cybersecurity skills</p>
+<a class="btn" href="#projects">Projects</a>
+<a class="btn" href="assets/Dima-Resum-Portfolio.docx" download>Resume</a>
+<a class="btn" href="https://www.linkedin.com/in/dima-naeem-mirza/">LinkedIn</a>
+<a class="btn" href="https://github.com/DimaNaeem">GitHub</a>
+</header>
+
+<section><h2>About me</h2>
+<p>I am a Computer Science graduate focused on data analysis. I use SQL, Excel, Power BI and Tableau to answer business questions, and I have a background in web development, IT and cybersecurity.</p>
+<p>My customer service and operations work shows me how data affects real customers and orders. I enjoy maths and problem solving, and I like explaining ideas in simple words.</p></section>
+
+<section><h2>Skills</h2><div class="grid">
+<div class="card"><h3>Data</h3><p>SQL Server, MySQL, Excel, Power BI, DAX, Power Query, Tableau, Python (pandas, NumPy, matplotlib)</p></div>
+<div class="card"><h3>Web and programming</h3><p>HTML, CSS, JavaScript, PHP, Java, Spring Boot</p></div>
+<div class="card"><h3>IT and security</h3><p>Splunk, Wireshark, OWASP ZAP, Burp Suite, Active Directory, Azure and AWS basics</p></div>
+<div class="card"><h3>Learning now</h3><p>Power Automate, Power Apps, Microsoft Access, Pega</p></div>
+</div></section>
+
+<section id="projects"><h2>Data projects</h2><div class="grid">
+<div class="card"><img src="https://raw.githubusercontent.com/DimaNaeem/Grocery-Promotion-Analysis-SQL-Tableau/main/images/dashboard.png" alt="Grocery dashboard"><h3>Grocery Promotion Analysis</h3><p>Do coupons and campaigns increase spending? Analysed 2.5M+ transaction rows with SQL and Tableau.</p><a href="https://github.com/DimaNaeem/Grocery-Promotion-Analysis-SQL-Tableau">Code</a> · <a href="https://public.tableau.com/app/profile/dima.naeem/viz/GroceryPromotionAnalysis/Overview">Live dashboard</a></div>
+<div class="card"><img src="https://raw.githubusercontent.com/DimaNaeem/Amazon-Clothing-Sales-PowerBI/main/Amazon/images/01-sales-overview.png" alt="Sales dashboard"><h3>Clothing Sales Dashboard</h3><p>Power BI and DAX analysis of 20,960 orders: sales, regions, discounts, reviews and delivery.</p><a href="https://github.com/DimaNaeem/Amazon-Clothing-Sales-PowerBI">View project</a></div>
+<div class="card"><img src="assets/Covid19.png" alt="COVID-19 dashboard"><h3>COVID-19 Analysis</h3><p>SQL and Power BI study of global trends, death rates and vaccination.</p><a href="https://github.com/DimaNaeem/Covid19-SQL-PowerBi">View project</a></div>
+</div></section>
+
+<section><h2>Software and security projects</h2><div class="grid">
+<div class="card"><h3>CyberSentinel</h3><p>AI assistant for reviewing security alerts (Python, RAG, FastAPI).</p><a href="https://github.com/DimaNaeem/cybersentinel">View project</a></div>
+<div class="card"><h3>IAM Dashboard</h3><p>Users, roles, permissions and audit logs (Java, Spring Boot).</p><a href="https://github.com/DimaNaeem/iam-dashboard">View project</a></div>
+</div></section>
+
+<section><h2>Experience</h2><div class="card">
+<p><b>Customer Service Representative, DIAMED Lab Supplies</b> (2025 to present): customer orders, product data updates and SQL queries on business data.</p>
+<p><b>Data Analyst (contract, part-time), emergiTEL</b> (2023 to 2024): Excel KPI reporting that saved 12+ hours per week.</p>
+</div></section>
+
+<section><h2>Maths and teaching</h2><p>I earned an A* in O-Level Mathematics and teach maths online to Grades 8–12. Teaching helps me explain technical ideas in simple words.</p></section>
+
+<footer><a href="mailto:naeem.dima30@gmail.com">Email me</a></footer>
+
+<div id="chat">
+<div id="box" class="card" hidden><p id="msg">Hi! How can I help you?</p>
+<button data-a="skills">Skills</button><button data-a="resume">Resume</button><button data-a="contact">Contact</button></div>
+<button id="open">Need help?</button>
+</div>
+<script>
+const answers={
+skills:'SQL, Power BI, Tableau, Excel, Python and web basics.',
+resume:'<a href="assets/Dima-Resum-Portfolio.docx" download>Download my resume</a>',
+contact:'<a href="mailto:naeem.dima30@gmail.com">Email me</a>'};
+open_=document.getElementById('open');
+open_.onclick=()=>box.hidden=!box.hidden;
+document.querySelectorAll('[data-a]').forEach(b=>b.onclick=()=>msg.innerHTML=answers[b.dataset.a]);
+</script>
+</body></html>
